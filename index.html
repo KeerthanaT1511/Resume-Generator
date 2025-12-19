@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="vtslogo.jpg" alt="VTS Logo">
+        </div>
+
+        <div class="nav-center">
+            <h1>Resume Generator</h1>
+        </div>
+    </nav>
+
+
+    <div class="container">
+
+
+        <div class="form-section">
+            <h2>Enter Resume Details</h2>
+            <div class="form-group">
+                <label>Profile Photo</label>
+                <input type="file" id="photo" accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label>Phone</label>
+                <input type="text" id="phone">
+            </div>
+
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" id="location">
+            </div>
+
+            <div class="form-group">
+                <label>Professional Summary</label>
+                <textarea id="summary"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Skills</label>
+                <textarea id="skills"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Education</label>
+                <textarea id="education"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Experience / Project</label>
+                <textarea id="experience"></textarea>
+            </div>
+
+            <button onclick="generateResume()">Generate Resume</button>
+            <button onclick="downloadPDF()" style="background:#16a34a;">Download PDF</button>
+        </div>
+
+        <!-- RESUME PREVIEW -->
+        <div class="resume-section" id="resume">
+            <div class="resume-header">
+                <img id="profilePic" src="" alt="Profile Photo">
+                <h1 id="rName">Your Name</h1>
+                <p id="rContact">Email | Phone | Location</p>
+            </div>
+
+
+            <div class="section">
+                <h3>Professional Summary</h3>
+                <p id="rSummary"></p>
+            </div>
+
+            <div class="section">
+                <h3>Skills</h3>
+                <p id="rSkills"></p>
+            </div>
+
+            <div class="section">
+                <h3>Education</h3>
+                <p id="rEducation"></p>
+            </div>
+
+            <div class="section">
+                <h3>Experience / Projects</h3>
+                <p id="rExperience"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="JS/script.js">
+
+    </script>
+
+</body>
+
+</html>
